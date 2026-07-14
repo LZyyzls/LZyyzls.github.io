@@ -1,0 +1,39 @@
+﻿baseURL: "https://lzyyzls.github.io/"
+languageCode: "zh-cn"
+title: "LZ 的 Agent 研究笔记"
+theme: "hermit-v2"
+
+hasCJKLanguage: true
+enableRobotsTXT: true
+enableEmoji: true
+
+params:
+  homeSubtitle: "LLM Agent / Multi-Agent / Research Notes"
+  description: "记录 LLM Agent、多智能体系统、MCP、Docker、Git、论文阅读和实验笔记"
+  code_copy_button: true
+  scrollToTop: true
+  shareSocial: false
+  footerHideThemeName: false
+  listLayout:
+    - description
+    - tags
+    - categories
+
+author:
+  name: "LZ"
+  link: "/about/"
+
+menus:
+  main:
+    - name: "文章"
+      url: "/posts/"
+      weight: 10
+    - name: "论文阅读"
+      url: "/papers/"
+      weight: 20
+    - name: "标签"
+      url: "/tags/"
+      weight: 30
+    - name: "关于"
+      url: "/about/"
+      weight: 40
